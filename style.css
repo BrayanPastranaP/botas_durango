@@ -1,0 +1,88 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #bea74e;
+  padding: 30px;
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+header p {
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Catálogo responsivo */
+#catalogo {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#catalogo a{
+text-decoration: none;
+}
+
+/* Tarjeta de bota */
+.bota {
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.bota img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Botón "Me interesa" */
+.btn-interesa {
+    
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #842A20;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-top: 1px solid #ddd;
+}
+
+.btn-interesa:hover {
+  background-color: #a3392a;
+}
+
+
+
+@media (min-width: 768px) {
+  #catalogo {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bota {
+    width: 300px;
+  }
+}

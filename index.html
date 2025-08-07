@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Botas Durango</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Botas Durango</h1>
+    <p>Catálogo oficial</p>
+  </header>
+
+  <main id="catalogo"></main>
+
+  <script>
+    const totalBotas = 199;
+    const catalogo = document.getElementById("catalogo");
+    const numeroWhatsapp = "526181002998"; // Reemplaza con tu número real
+
+    for (let i = 1; i <= totalBotas; i++) {
+      const nombre = `bota_${i}`;
+      const mensaje = encodeURIComponent(`Hola, estoy interesado en la bota ID ${nombre}`);
+      const enlaceWhatsapp = `https://wa.me/${numeroWhatsapp}?text=${mensaje}`;
+
+      const contenedor = document.createElement("div");
+      contenedor.classList.add("bota");
+
+      contenedor.innerHTML = `
+        <a href="${enlaceWhatsapp}" target="_blank" rel="noopener">
+          <img src="botas/${nombre}.webp" loading="lazy" alt="Bota ${nombre}" />
+        </a>
+        <a href="${enlaceWhatsapp}" target="_blank" rel="noopener">
+          <button class="btn-interesa">Me interesa</button>
+        </a>
+      `;
+
+      catalogo.appendChild(contenedor);
+    }
+  </script>
+</body>
+</html>
